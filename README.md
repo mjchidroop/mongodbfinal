@@ -284,14 +284,14 @@ db.products.aggregate([
 <img width="1445" height="902" alt="image" src="https://github.com/user-attachments/assets/5758223c-1154-4eb1-9296-11db7f4c3cbd" />
 
 
-
+---
 
 
 <img width="487" height="375" alt="image" src="https://github.com/user-attachments/assets/b79ff5d7-4f37-4b7e-918c-e8de1aa401f7" />
 
 
 
-
+---
 
 
 
@@ -299,14 +299,14 @@ db.products.aggregate([
 
 
 
-
+---
 
 
 <img width="292" height="325" alt="image" src="https://github.com/user-attachments/assets/13892282-47da-455e-ab29-fd180afb23f5" />
 
 
 
-
+---
 
 
 
@@ -314,14 +314,14 @@ db.products.aggregate([
 
 
 
-
+---
 
 
 <img width="635" height="600" alt="image" src="https://github.com/user-attachments/assets/2458b47a-5e04-479c-a24f-dac0018c850c" />
 
 
 
-
+---
 
 
 
